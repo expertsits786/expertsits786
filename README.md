@@ -1,7 +1,5 @@
 # Experts IT Solution | إكسبرتس
 
-<img src="https://expertsitsresources.wordpress.com/wp-content/uploads/2026/11/vector-logo-original.png" alt="Experts IT Solution company logo" width="280" height="80">
-
 ![ExpertsITS services: design, development, SEO and business IT](https://expertsitsresources.wordpress.com/wp-content/uploads/2026/11/expertsits-services-cover-master.png)
 
 We help Saudi businesses plan and deliver websites, ecommerce, applications, UI/UX, SEO and business IT in English and Arabic. Founded in 2010. This profile shares company-authored planning guidance; examples below are hypothetical.
@@ -38,7 +36,7 @@ A handover should let another person repeat the review. Start with one real visi
 These links lead to our own company services, not independent endorsements.
 
 - [Website development | تطوير المواقع](https://expertsits.com/services/web-development/)
-- [UI/UX design | تصميم تجربة المستخدم](https://expertsits.com/services/app-ui-ux-design/)
+- [UI/UX design | تصميم تجربة المستخدم](https://expertsits.com/services/app-development/app-ui-ux-design/)
 - [Arabic company website | موقع الشركة بالعربية](https://expertsits.com/ar/)
 - [Experts IT Solution](https://expertsits.com/)
 
